@@ -2,9 +2,9 @@ The architecture of the system is given in the diagram at https://github.com/nab
 
 ## Input into PARADISEC
 
-* metadata can be imported from METS (Metadata Encoding and Transmission Standard) files and http://en.wikipedia.org/wiki/METS and CSV files either per item or per collection; we will create example files which can be adapted by the user
+* metadata can be imported from METS (Metadata Encoding and Transmission Standard) files and http://en.wikipedia.org/wiki/METS and CSV files either per item or per collection; we will create example files which can be adapted by the user [import.php is currently used]
 
-* metadata will be extracted from the audio or video essence files mostly to gain encoding metadata, but possibly also ID3 tags and similar semantic metadata; this process runs on the ingested essence files
+* metadata will be extracted from the audio or video essence files mostly to gain encoding metadata, but possibly also ID3 tags and similar semantic metadata; this process runs on the ingested essence files [file_adder.php (for WAV) and non-audio_fileadder.php are currently used]
 
 * metadata for items and collections will be completed manually through the PARADISEC catalog
 
@@ -13,14 +13,14 @@ The architecture of the system is given in the diagram at https://github.com/nab
 
 ## Export from PARADISEC
 
-* metadata for an item / collection can be exported to a METS file for storage with the archived audio, video and other essence files
+* metadata for an item / collection can be exported to a METS or CSV file for storage with the archived audio, video and other essence files [download_csv.php and collection_xml.php are currently used]
 
-* specific metadata is also exported to an imp.xml file which is required for the sealing process to BWF and XMF
+* specific metadata is also exported to an imp.xml file which is required for the sealing process to BWF and XMF [diverse versions of bwf.php are currently used]
 
 
 ## Audio and video handling
 
-* audio and video is provided in diverse formats and converted to MP4 and MP3 by external company (DAMSMART)
+* audio and video is provided in diverse formats and converted to MP4 (MJPEG2000?) and MP3 (WAV?) by external company (DAMSMART)
 
 * MP4 is converted/transcoded to shorter MP4 and WebM extract for Web publishing (DAMSMART or internal?)
 
