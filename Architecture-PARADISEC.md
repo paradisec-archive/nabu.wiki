@@ -2,7 +2,7 @@ The architecture of the system is given in the diagram at https://github.com/nab
 
 ## Input into PARADISEC
 
-* metadata can be imported from METS (Metadata Encoding and Transmission Standard) files http://en.wikipedia.org/wiki/METS either per item or per collection; we will create example files which can be adapted by the user
+* metadata can be imported from METS (Metadata Encoding and Transmission Standard) files and http://en.wikipedia.org/wiki/METS and CSV files either per item or per collection; we will create example files which can be adapted by the user
 
 * metadata will be extracted from the audio or video essence files mostly to gain encoding metadata, but possibly also ID3 tags and similar semantic metadata; this process runs on the ingested essence files
 
