@@ -20,7 +20,7 @@ The architecture of the system is given in the diagram at https://github.com/nab
 
 ## Audio and video handling
 
-* audio and video is provided in diverse formats and converted to MJPEG2000 + MP4 by external company and WAV + MP3 by proprietary software run internally
+* audio and video is provided in diverse formats and converted to MJPEG2000 + MP4 by external company and WAV + MP3 by Dobbin software run internally (http://www.cube-tec.com/dobbin/fpus/encoding.html)
 
 * MP4 is converted/transcoded to shorter MP4 and WebM extract for Web publishing
 
