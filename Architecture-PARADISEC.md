@@ -20,17 +20,17 @@ The architecture of the system is given in the diagram at https://github.com/nab
 
 ## Audio and video handling
 
-* audio and video is provided in diverse formats and converted to MP4 (MJPEG2000?) and MP3 (WAV?) by external company (DAMSMART)
+* audio and video is provided in diverse formats and converted to MJPEG2000 + MP4 by external company and WAV + MP3 by proprietary software run internally
 
-* MP4 is converted/transcoded to shorter MP4 and WebM extract for Web publishing (DAMSMART or internal?)
+* MP4 is converted/transcoded to shorter MP4 and WebM extract for Web publishing
 
-* MP3 is converted/transcoded to shorter MP3 and Ogg Vorbis extract for Web publishing (DAMSMART or internal?)
+* MP3 is converted/transcoded to shorter MP3 and Ogg Vorbis extract for Web publishing
 
-* imp.xml file and MP3 are used to seal audio to BWF file, and with MP4 to seal video to MXF file (DAMSMART or special software that we run?)
+* imp.xml file and WAV are used to seal audio to BWF file using internally run software, and MJPEG2000 to seal video to MXF file (special software that we run?)
 
 * BWF and MXF and METS files are archived (Uni Sydney) and backed up off-site (NCI)
 
-* Web MP4, WebM, MP3 and Ogg Vorbis file extracts are served on Web server (Uni Sydney)
+* Web MP4, WebM, MP3 and Ogg Vorbis files (extracts and full files) are served on Web server (Uni Sydney)
 
 
 ## Notifications and Tracking
