@@ -4,9 +4,16 @@ Nick can you put an  X in the signoff column when you are happy with the action.
 
 | PDSC File | # Files | What is it | Notes | Action | NT SignOff  |
 | --------- | ------- | ---------- | ----- | ------ | ----------- |
-| checksum-PDSC_ADMIN.txt | 66831 | File checksums | Deprecated by OCFL | Don't migrate | [x] |
-| thumb-PDSC_ADMIN.jpg | 114690 | Thumbnails | Used for quick viewing. @johnf suggests we don't store these in OFCL but instead external to the catalog | TBA | [] |
-| spectrum-PDSC_ADMIN.jpg | 18223 | Audio visualisation | Not used, there are better JS base alternatives | Delete Now | [] |
-
-
+| checksum-PDSC_ADMIN.txt | 66831 | File checksums | Deprecated by OCFL | Don't migrate |  |
+| thumb-PDSC_ADMIN.jpg | 114690 | Thumbnails | Used for quick viewing. @johnf suggests we don't store these in OFCL but instead external to the catalog | TBA | |
+| spectrum-PDSC_ADMIN.jpg | 18223 | Audio visualisation | Not used, there are better JS base alternatives | Delete Now | |
+| spectrum-PDSC_ADMIN.json | 18223 | Audio visualisation | Not used, there are better JS base alternatives | Delete Now | |
+| spectrum-PDSC_ADMIN.htm | 1 | Audio visualisation | Not used, there are better JS base alternatives | Delete Now | | 
+| CAT-PDSC_ADMIN.xml | 38303 | XML Representation | To be replaced by ROCreate | Don't migrate | |  
+| df-PDSC_ADMIN.pdf | 444 | Deposit Forms | Suggest we add to the deposit workflow, add as items that show up in Nabu to admins and add to OCFL | |
+| soundimage-PDSC_ADMIN.jpg | 3 | ??? | ??? | Delete? | |
+| df-PDSC_ADMIN.rtf | 2 | Despoit Forms | They should be PDF | Convert to PDF and replace | |
+| preview-PDSC_ADMIN.ogg | 1 | Assume it was an experiment | | Delete | |
+| thumb-PDSC_ADMIN.jpgf.tif | 1 | extension error | CLC is going to be deleted | Ignore | |
+| 
 
