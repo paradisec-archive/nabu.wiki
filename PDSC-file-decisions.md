@@ -15,5 +15,7 @@ Nick can you put an  X in the signoff column when you are happy with the action.
 | df-PDSC_ADMIN.rtf | 2 | Despoit Forms | They should be PDF | Convert to PDF and replace | |
 | preview-PDSC_ADMIN.ogg | 1 | Assume it was an experiment | | Delete | |
 | thumb-PDSC_ADMIN.jpgf.tif | 1 | extension error | CLC is going to be deleted | Ignore | |
-| 
-
+| df_revised-PDSC_ADMIN.pdf | 1 | Revised Deposit Form | Access rights were changed | Combine PDFs and reupload | |
+| LIST-PDSC_ADMIN.txt | 1 | | | | |
+| SoCog df files | 14 | Multple Deposit Forms for Large Project | Either combine or we come up with a naming scheme to support multiple DFs | TBA | |
+| OE2-aazRO20141009_03 | 1 | | Double dots in extension | To be reuploaded | |
