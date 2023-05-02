@@ -10,7 +10,7 @@ Nick can you put an  X in the signoff column when you are happy with the action.
 | spectrum-PDSC_ADMIN.json | 18223 | Audio visualisation | Not used, there are better JS base alternatives | Delete Now |X |
 | spectrum-PDSC_ADMIN.htm | 1 | Audio visualisation | Not used, there are better JS base alternatives | Delete Now |X | 
 | CAT-PDSC_ADMIN.xml | 38303 | XML Representation | To be replaced by ROCreate | Don't migrate | X|  
-| df-PDSC_ADMIN.pdf | 444 | Deposit Forms | Suggest we add to the deposit workflow, add as items that show up in Nabu to admins and add to OCFL | |
+| df-PDSC_ADMIN.pdf | 444 | Deposit Forms | Suggest we add to the deposit workflow, add as items that show up in Nabu to admins and add to OCFL | Agree, we need. abetter process for ingestion, and for having visibility of these files. Currently, they are stored in the first item in a collection, not very useful, and with the risk aht a new item could become the first item alphabetically, so we lose track of where the deposit form is |
 | soundimage-PDSC_ADMIN.jpg | 3 | ??? | ??? | Delete? | X|
 | df-PDSC_ADMIN.rtf | 2 | Desposit Forms | They should be PDF | Convert to PDF and replace | |
 | preview-PDSC_ADMIN.ogg | 1 | Assume it was an experiment | | Delete | X|
