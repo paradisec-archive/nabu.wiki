@@ -116,7 +116,7 @@ Propose we import the following XML described below using HAML.
 | Question | PARADISEC Feedback |
 | -------- | ------------------ |
 | What should we put in the description, maybe just the title and description from the item, maybe some collection bits as well | |
-| What makes sense to put as the originator moving forward. Would PARADISEC be better than the collector | |
-| Should we put the https://catalog.paradisec.org.au/repository/AC3/1001/AC3-1001-ExtraCharacters_XY_2.mp3 URL in the originator, Note this isn't what it's really for | |
-| All essences have the same metadata, as we use the item meta data. Does this make sense in all cases | |
-| Do we put anything in the aXML e.g. the ROCrate for example or maybe we make up some XML with key information points? | |
+| What makes sense to put as the originator moving forward. Would PARADISEC be better than the collector | No, the collector belongs here|
+| Should we put the https://catalog.paradisec.org.au/repository/AC3/1001/AC3-1001-ExtraCharacters_XY_2.mp3 URL in the originator, Note this isn't what it's really for | This does need to be somewhere, maybe in the description|
+| All essences have the same metadata, as we use the item meta data. Does this make sense in all cases | yes, as the idea is for them to be independently attributable, so the item-level metadata is right|
+| Do we put anything in the aXML e.g. the ROCrate for example or maybe we make up some XML with key information points? |No need, we treat the catalog as the authoritative version and fixing the metadata in a header at the time of ingestion is not a good idea. |
