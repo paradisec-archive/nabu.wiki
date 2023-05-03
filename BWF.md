@@ -88,7 +88,7 @@ Propose we import the following XML described below using HAML.
    %Originator= @item.collector_name
    %OriginationDate= @item.originated_on
    %BextVersion 1
-   %CodingHistory A=PCM,F=96000,W=24,M=joint-stereo
+   %CodingHistory A=PCM,F=96000,W=24,M=stereo
 ```
 
 ### Notes
@@ -98,7 +98,7 @@ Propose we import the following XML described below using HAML.
     - Or maybe item as well?
 - Workout of CodingHistory should have stereo or joint-stereo
 - Dropped the following elements that are included in the spec
-  - OriginatorReference - Doesn't make sense for our use case as we aren't a broadcaster
+  - OriginatorReference - Doesn't make sense for our use case as we aren't a broadcaster but maybe we put the URL identifier?
   - OriginationTime - We don't have time level accuracy
   - TimeReference_translated - We don't care about time codes
   - TimeReference - We don't care about time codes
@@ -109,3 +109,14 @@ Propose we import the following XML described below using HAML.
 
 ## AXML
 * We can store any XML we want in this section
+
+
+# Questions
+
+| Question | PARADISEC Feedback |
+| -------- | ------------------ |
+| What should we put in the description, maybe just the title and description from the item, maybe some collection bits as well | |
+| What makes sense to put as the originator moving forward. Would PARADISEC be better than the collector | |
+| Should we put the https://catalog.paradisec.org.au/repository/AC3/1001/AC3-1001-ExtraCharacters_XY_2.mp3 URL in the originator, Note this isn't what it's really for | |
+| All essences have the same metadata, as we use the item meta data. Does this make sense in all cases | |
+| Do we put anything in the aXML e.g. the ROCrate for example or maybe we make up some XML with key information points? | |
