@@ -73,9 +73,16 @@ Configuration either via regex or simple javascript function will aide in the tr
 
 ### Possible interface spec
 
+GET /object/:identifier
+* Lists all the filenames in the identifier
+* e.g. GET /object/NT1-001, should include metadata like checksums
+
+GET /object
+* Lists all the identifiers in the catalog
+* e.g. GET /object, should include metadata like checksums
+
 HEAD /object/:identifier/:filename
 * Checks if the file exists
-* Should provide any available checksums where supported
 * e.g. HEAD /object/NT1-001/NT1-001-001A.mp3 would return 200 OK if the mp3 exists
 
 GET /object/:identifier/:filename
@@ -116,4 +123,5 @@ Questions
 * Support for listing versions of an object
 * Support for retrieving a specific version of an object
 * Authentication (something that can be configured and provided by the source syste,
+* Pagination on lists
 
