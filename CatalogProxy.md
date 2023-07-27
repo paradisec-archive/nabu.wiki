@@ -65,8 +65,8 @@ For example for PARADISEC. We would pass NT1 for collections and NT1-001 for ite
 The config would translate as follows:
 * Standard Disk: NT1=/srv/catalog/NT1, NT1-001=/srv/catalog/NT1/001
 * Standard S3: NT1=s3://bucket-nabu/NT1, NT1-001=s3://bucket-nabu/NT1/001
-* OCFL Disk: NT1={ respository: '/srv/catalog', identifier: https://catalog.paradisec.org.au/NT1', NT1-001={ repository: '/srv/catalog', identifier: https://catalog.paradeisec.org.au/NT1/001 }
-* OCFL S3: NT1={ respository: 's3://nabu-bucket', identifier: https://catalog.paradisec.org.au/NT1', NT1-001={ repository: 's3:nabu-bucket', identifier: https://catalog.paradeisec.org.au/NT1/001 }
+* OCFL Disk: NT1={ repository: '/srv/catalog', identifier: https://catalog.paradisec.org.au/NT1', NT1-001={ repository: '/srv/catalog', identifier: https://catalog.paradisec.org.au/NT1/001 }
+* OCFL S3: NT1={ repository: 's3://nabu-bucket', identifier: https://catalog.paradisec.org.au/NT1', NT1-001={ repository: 's3:nabu-bucket', identifier: https://catalog.paradisec.org.au/NT1/001 }
 
 The proxy is designed to be as simple as possible, it will never require a database, it is simply translating S3, Disk and OCFL access to a simple REST endpoint.
 Configuration either via regex or simple javascript function will aide in the translation.
