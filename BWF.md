@@ -89,17 +89,12 @@ We use the following XML template https://github.com/nabu-catalog/nabu/blob/main
 - Leave ixml empty doesn't seem relevant
 - Leave XML - https://github.com/adobe/XMP-Toolkit-SDK/blob/main/docs/XMPSpecificationPart1.pdf
 
-
 ## AXML
 * We can store any XML we want in this section
-
 
 # Questions
 
 | Question | PARADISEC Feedback |
 | -------- | ------------------ |
 | What should we put in the description, maybe just the title and description from the item, maybe some collection bits as well | |
-| Should we put the https://catalog.paradisec.org.au/repository/AC3/1001/AC3-1001-ExtraCharacters_XY_2.mp3 URL in the originator, Note this isn't what it's really for | This does need to be somewhere, maybe in the description|
-| All essences have the same metadata, as we use the item meta data. Does this make sense in all cases | yes, as the idea is for them to be independently attributable, so the item-level metadata is right|
-| Do we put anything in the aXML e.g. the ROCrate for example or maybe we make up some XML with key information points? |No need, we treat the catalog as the authoritative version and fixing the metadata in a header at the time of ingestion is not a good idea. |
 | What should coding history show? In an sample file I looked at it had lots of entries maybe based on Dobbin pipeline. I suggest we just put A=PCM,F=96000,W=24,M=stereo,T=Paragest Pipeline | |
