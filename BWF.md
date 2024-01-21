@@ -98,3 +98,5 @@ We use the following XML template https://github.com/nabu-catalog/nabu/blob/main
 | -------- | ------------------ |
 | What should we put in the description, maybe just the title and description from the item, maybe some collection bits as well | |
 | What should coding history show? In an sample file I looked at it had lots of entries maybe based on Dobbin pipeline. I suggest we just put A=PCM,F=96000,W=24,M=stereo,T=Paragest Pipeline | |
+| Dobbun used to store Ingest notes in to a quality events segment. This isn't supported by BWF MetaEdit. What do we want to do with this?
+We could store them in the description, not at all or in the ACML section with some different XML
